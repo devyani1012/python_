@@ -1,0 +1,13 @@
+#
+import numpy as np
+consumption=np.array([
+    [2.5,3.2,4.1,2.1],
+    [3.4,2.2,5.1,4.0],
+    [7.5,5.5,4.7,3.3]
+])
+
+print("average com:",np.mean(consumption))
+print("comsumption variation:",np.std(consumption))
+
+print("pean comsumption:",np.max(consumption))
+print("peak hours:",np.argmax(consumption))

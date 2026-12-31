@@ -1,10 +1,10 @@
-import seaborn as sns
+#import seaborn as sns
 
-tips = sns.load_dataset('tips')
+#tips = sns.load_dataset('tips')
 
-tips.to_csv('iris.csv', index=False)
+#tips.to_csv('iris.csv', index=False)
 
-print(tips.head())
+#print(tips.head())
 
 import numpy as np
 import pandas as pd

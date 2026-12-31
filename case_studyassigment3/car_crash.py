@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt 
-df=pd.read_csv("case_studyassigment3/car_crash.csv")
+df=pd.read_csv("car_crash.csv")
 print(df.head())
 #Create a NumPy array of total crashes from the dataset. (2 M) 
 total_crashes=np.array(df["total"])
